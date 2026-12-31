@@ -10,8 +10,8 @@ class MathDoodleDefenders:
         """Initialise the game and create game resources"""
         pygame.init()
 
-        self.screen = pygame.display.set.mode((1200, 800))
-        pygame.display.set_caption(("Math Doodle Defenders"))
+        self.screen = pygame.display.set_mode((1200, 800))
+        pygame.display.set_caption("Math Doodle Defenders")
 
     def run_game(self):
         """Start main loop for the game"""
@@ -19,7 +19,7 @@ class MathDoodleDefenders:
             # Watch for keyboard and mouse events.
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
-                    sys.exit
+                    sys.exit()
 
             # Make the most recently drawn screen visible.
             pygame.display.flip()
